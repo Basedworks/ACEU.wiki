@@ -17,7 +17,7 @@ You can find other documentations here:
 - [Json Documentation](./jsondoc)
 - [Properties Documentation](./propdoc)
 - [XML Documentation](./xmldoc)
-- [INI Documentation)./inidoc)
+- [INI Documentation](./inidoc)
 
 ***
 
